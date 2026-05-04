@@ -1,5 +1,0 @@
-export * from './email.schema'
-export * from './password.schema'
-export * from './objectId.schema'
-export * from './phoneNumber.schema'
-export * from './resourceId.schema'
